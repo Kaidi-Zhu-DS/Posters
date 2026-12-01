@@ -1,0 +1,2 @@
+model,feature_set,best_alpha,mean_cv_rmse,std_cv_rmse,mean_cv_mae,std_cv_mae
+Ridge (AR only),AR_only,0.001,1.5308226253934771,0.34891674923159594,1.3145118035507455,0.31242293922320535

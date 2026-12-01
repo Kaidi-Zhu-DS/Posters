@@ -1,0 +1,106 @@
+{
+    "status": "provisional_pending_team_agreement",
+    "task": "One-year-ahead MID count regression",
+    "target": "y_active_mid_count",
+    "feature_sets": {
+        "full": [
+            "red_ratio_mean",
+            "saturation_mean_mean",
+            "lightness_mean_mean",
+            "lightness_std_mean",
+            "size_area_cm2_mean",
+            "size_aspect_ratio_mean",
+            "title_han_count_mean",
+            "designer_has_identified_mean",
+            "designer_org_name_marker_mean",
+            "publisher_military_name_marker_mean",
+            "archive_theme_military_mean",
+            "archive_tag_military_personnel_mean",
+            "mid_lag1",
+            "mid_lag2"
+        ],
+        "without_archive": [
+            "red_ratio_mean",
+            "saturation_mean_mean",
+            "lightness_mean_mean",
+            "lightness_std_mean",
+            "size_area_cm2_mean",
+            "size_aspect_ratio_mean",
+            "title_han_count_mean",
+            "designer_has_identified_mean",
+            "designer_org_name_marker_mean",
+            "publisher_military_name_marker_mean",
+            "mid_lag1",
+            "mid_lag2"
+        ]
+    },
+    "autoregressive_features": [
+        "mid_lag1",
+        "mid_lag2"
+    ],
+    "development_poster_years": [
+        1951,
+        1999
+    ],
+    "embargo_poster_year": 2000,
+    "test_poster_years": [
+        2001,
+        2013
+    ],
+    "cv": {
+        "strategy": "TimeSeriesSplit",
+        "n_splits": 4,
+        "test_size": 6,
+        "gap": 1
+    },
+    "random_states": [
+        0,
+        42,
+        123,
+        2026,
+        3407
+    ],
+    "primary_metric": "RMSE",
+    "secondary_metric": "MAE",
+    "model_selection_scoring": "neg_root_mean_squared_error",
+    "feature_types": {
+        "continuous": [
+            "red_ratio_mean",
+            "saturation_mean_mean",
+            "lightness_mean_mean",
+            "lightness_std_mean",
+            "size_area_cm2_mean",
+            "size_aspect_ratio_mean",
+            "title_han_count_mean",
+            "designer_has_identified_mean",
+            "designer_org_name_marker_mean",
+            "publisher_military_name_marker_mean",
+            "archive_theme_military_mean",
+            "archive_tag_military_personnel_mean"
+        ],
+        "discrete_numerical": [
+            "mid_lag1",
+            "mid_lag2"
+        ],
+        "categorical": [],
+        "ordinal": []
+    },
+    "preprocessing": {
+        "scaling_for_linear_and_svr": "StandardScaler",
+        "fit_on_training_only": true,
+        "imputation_required_for_development": false
+    },
+    "baselines": [
+        "Historical Mean",
+        "Persistence"
+    ],
+    "forecast_protocol": "Sequential one-year-ahead forecasts",
+    "notes": [
+        "Do not shuffle chronological observations.",
+        "Do not use year identifiers as predictors.",
+        "Archive features may introduce retrospective leakage.",
+        "Historical MID counts are assumed available at forecast time.",
+        "Use development CV for all model selection.",
+        "Keep the final test set untouched until model selection is complete."
+    ]
+}

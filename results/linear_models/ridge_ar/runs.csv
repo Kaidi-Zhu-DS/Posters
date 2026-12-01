@@ -1,0 +1,6 @@
+version,model,feature_set,random_state,best_params,mean_cv_rmse,std_fold_rmse,mean_cv_mae,mean_train_rmse,model_file
+final,RidgeAR,AR_only,0,"{""ridge__alpha"": 0.001}",1.5308226253934771,0.3489167492315958,1.3145118035507457,1.8675548720885295,results/linear_models/ridge_ar/RidgeAR_AR_only_seed_0.joblib
+final,RidgeAR,AR_only,42,"{""ridge__alpha"": 0.001}",1.5308226253934771,0.3489167492315958,1.3145118035507457,1.8675548720885295,results/linear_models/ridge_ar/RidgeAR_AR_only_seed_42.joblib
+final,RidgeAR,AR_only,123,"{""ridge__alpha"": 0.001}",1.5308226253934771,0.3489167492315958,1.3145118035507457,1.8675548720885295,results/linear_models/ridge_ar/RidgeAR_AR_only_seed_123.joblib
+final,RidgeAR,AR_only,2026,"{""ridge__alpha"": 0.001}",1.5308226253934771,0.3489167492315958,1.3145118035507457,1.8675548720885295,results/linear_models/ridge_ar/RidgeAR_AR_only_seed_2026.joblib
+final,RidgeAR,AR_only,3407,"{""ridge__alpha"": 0.001}",1.5308226253934771,0.3489167492315958,1.3145118035507457,1.8675548720885295,results/linear_models/ridge_ar/RidgeAR_AR_only_seed_3407.joblib

@@ -1,11 +1,11 @@
-model,feature_set,random_state,best_params,mean_cv_rmse,std_fold_rmse,mean_cv_mae,std_fold_mae,mean_train_rmse
-SVR,full,0,"{""model__C"": 10, ""model__epsilon"": 1.0, ""model__gamma"": ""scale""}",1.7983948097606506,0.6821636286232572,1.475448367483339,0.7441533491385168,0.8671286177624828
-SVR,without_archive,0,"{""model__C"": 10, ""model__epsilon"": 1.0, ""model__gamma"": ""scale""}",1.7821183639919287,0.4989076756102103,1.5509255251062664,0.5684262950542224,0.9289496959950632
-SVR,full,42,"{""model__C"": 10, ""model__epsilon"": 1.0, ""model__gamma"": ""scale""}",1.7983948097606506,0.6821636286232572,1.475448367483339,0.7441533491385168,0.8671286177624828
-SVR,without_archive,42,"{""model__C"": 10, ""model__epsilon"": 1.0, ""model__gamma"": ""scale""}",1.7821183639919287,0.4989076756102103,1.5509255251062664,0.5684262950542224,0.9289496959950632
-SVR,full,123,"{""model__C"": 10, ""model__epsilon"": 1.0, ""model__gamma"": ""scale""}",1.7983948097606506,0.6821636286232572,1.475448367483339,0.7441533491385168,0.8671286177624828
-SVR,without_archive,123,"{""model__C"": 10, ""model__epsilon"": 1.0, ""model__gamma"": ""scale""}",1.7821183639919287,0.4989076756102103,1.5509255251062664,0.5684262950542224,0.9289496959950632
-SVR,full,2026,"{""model__C"": 10, ""model__epsilon"": 1.0, ""model__gamma"": ""scale""}",1.7983948097606506,0.6821636286232572,1.475448367483339,0.7441533491385168,0.8671286177624828
-SVR,without_archive,2026,"{""model__C"": 10, ""model__epsilon"": 1.0, ""model__gamma"": ""scale""}",1.7821183639919287,0.4989076756102103,1.5509255251062664,0.5684262950542224,0.9289496959950632
-SVR,full,3407,"{""model__C"": 10, ""model__epsilon"": 1.0, ""model__gamma"": ""scale""}",1.7983948097606506,0.6821636286232572,1.475448367483339,0.7441533491385168,0.8671286177624828
-SVR,without_archive,3407,"{""model__C"": 10, ""model__epsilon"": 1.0, ""model__gamma"": ""scale""}",1.7821183639919287,0.4989076756102103,1.5509255251062664,0.5684262950542224,0.9289496959950632
+version,model,feature_set,random_state,best_params,mean_cv_rmse,std_fold_rmse,mean_cv_mae,mean_train_rmse,model_file
+final,SVR,full,0,"{""svr__C"": 10, ""svr__epsilon"": 1.0, ""svr__gamma"": ""scale""}",1.785339342009181,0.6614449182994008,1.446689822660467,0.865508790711494,results/svm/SVR_full_seed_0.joblib
+final,SVR,full,42,"{""svr__C"": 10, ""svr__epsilon"": 1.0, ""svr__gamma"": ""scale""}",1.785339342009181,0.6614449182994008,1.446689822660467,0.865508790711494,results/svm/SVR_full_seed_42.joblib
+final,SVR,full,123,"{""svr__C"": 10, ""svr__epsilon"": 1.0, ""svr__gamma"": ""scale""}",1.785339342009181,0.6614449182994008,1.446689822660467,0.865508790711494,results/svm/SVR_full_seed_123.joblib
+final,SVR,full,2026,"{""svr__C"": 10, ""svr__epsilon"": 1.0, ""svr__gamma"": ""scale""}",1.785339342009181,0.6614449182994008,1.446689822660467,0.865508790711494,results/svm/SVR_full_seed_2026.joblib
+final,SVR,full,3407,"{""svr__C"": 10, ""svr__epsilon"": 1.0, ""svr__gamma"": ""scale""}",1.785339342009181,0.6614449182994008,1.446689822660467,0.865508790711494,results/svm/SVR_full_seed_3407.joblib
+final,SVR,without_archive,0,"{""svr__C"": 10, ""svr__epsilon"": 1.0, ""svr__gamma"": 0.1}",1.806073463638015,0.5324623762842201,1.5557055261236177,0.9039485471592384,results/svm/SVR_without_archive_seed_0.joblib
+final,SVR,without_archive,42,"{""svr__C"": 10, ""svr__epsilon"": 1.0, ""svr__gamma"": 0.1}",1.806073463638015,0.5324623762842201,1.5557055261236177,0.9039485471592384,results/svm/SVR_without_archive_seed_42.joblib
+final,SVR,without_archive,123,"{""svr__C"": 10, ""svr__epsilon"": 1.0, ""svr__gamma"": 0.1}",1.806073463638015,0.5324623762842201,1.5557055261236177,0.9039485471592384,results/svm/SVR_without_archive_seed_123.joblib
+final,SVR,without_archive,2026,"{""svr__C"": 10, ""svr__epsilon"": 1.0, ""svr__gamma"": 0.1}",1.806073463638015,0.5324623762842201,1.5557055261236177,0.9039485471592384,results/svm/SVR_without_archive_seed_2026.joblib
+final,SVR,without_archive,3407,"{""svr__C"": 10, ""svr__epsilon"": 1.0, ""svr__gamma"": 0.1}",1.806073463638015,0.5324623762842201,1.5557055261236177,0.9039485471592384,results/svm/SVR_without_archive_seed_3407.joblib

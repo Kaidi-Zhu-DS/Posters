@@ -1,0 +1,9 @@
+{
+  "version": "final",
+  "features": [
+    "mid_lag1",
+    "mid_lag2"
+  ],
+  "seed": 123,
+  "model": "RidgeAR"
+}

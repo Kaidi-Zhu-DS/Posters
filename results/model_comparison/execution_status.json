@@ -1,0 +1,17 @@
+{
+  "started_utc": "2026-12-01T21:44:03.112013+00:00",
+  "status": "complete_training_cv_handoff_test_deferred",
+  "execution_method": "Sequential Python exec of notebook cells; fresh namespace per notebook; outputs saved",
+  "completed": [
+    "modeling_preparation.ipynb",
+    "linear_models.ipynb",
+    "model_training.ipynb",
+    "missing_value+model_evaluation.ipynb",
+    "training_eda.ipynb (final appendix only)"
+  ],
+  "notebook": "training_eda.ipynb",
+  "updated_utc": "2026-12-01T22:01:57.481026+00:00",
+  "cell": 53,
+  "test_evaluated": false,
+  "canonical_training_notebook": "src/notebooks/model_training.ipynb"
+}

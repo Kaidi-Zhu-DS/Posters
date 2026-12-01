@@ -232,3 +232,10 @@ __marimo__/
 
 # macOS system files
 .DS_Store
+
+# Local backups and superseded untracked modeling explorations
+/results/notebook_backups/
+/results/model_evaluation/
+/results/model_evaluation_v2/
+/results/poster_embedding_eda/
+/figures/model_evaluation/

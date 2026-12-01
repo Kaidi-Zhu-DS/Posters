@@ -33,13 +33,13 @@ Missing X values are retained; imputation and scaling must be fitted within trai
 
 Exploratory data analysis was conducted on the development dataset, comprising 51 annual observations from 1949 to 1999. Each observation contains aggregated characteristics of Chinese propaganda posters from year \(t\), paired with the number of active militarized interstate disputes (MIDs) involving China in year \(t+1\).
 
-The held-out test set was excluded from all exploratory analyses and feature-selection decisions.
+The initial development EDA excluded held-out test outcomes. Subsequently, test-input missingness was inspected and the organizational designer-name feature was excluded in final. The final feature choice therefore cannot be described as wholly independent of test-input inspection.
 
-### Feature Selection
+### Historical provisional feature selection
 
 We initially considered 25 candidate predictors, including visual characteristics, textual and organizational metadata, and two military-related archive indicators.
 
-To reduce redundancy and improve interpretability, we examined feature distributions, sparsity, and pairwise Pearson correlations. We proposed a reduced set of 12 features:
+To reduce redundancy and improve interpretability, we examined feature distributions, sparsity, and pairwise Pearson correlations. The initial EDA proposed a reduced set of 12 poster features (historical, superseded as a final model list):
 
 | Category | Selected Features |
 |---|---|
@@ -51,7 +51,7 @@ To reduce redundancy and improve interpretability, we examined feature distribut
 
 The maximum absolute pairwise correlation decreased from approximately 0.981 among the original candidates to 0.801 among the selected features.
 
-The reduced feature set is exploratory rather than statistically optimal and will be evaluated through chronological cross-validation.
+This historical reduced set is exploratory rather than statistically optimal. The current final configuration has 11 poster features; consult DATA_DICTIONARY.md and the revised workflow. The correlation values above apply only to the original 12-feature exploratory set.
 
 **Note:** Archive theme and personnel tags were assigned retrospectively and may not have been available at the historical prediction date.
 
@@ -101,3 +101,9 @@ The analysis uses:
 All figures were generated using Python, pandas, NumPy, and Matplotlib.
 
 EDA was restricted to the development data. Scaling, supervised feature selection, and hyperparameter tuning will be performed within chronological training folds during model development.
+
+## Current revised training and EDA
+
+See [REVISED_TRAINING_WORKFLOW.md](REVISED_TRAINING_WORKFLOW.md) for the four-notebook run order. The old cells and figures in training_eda.ipynb are explicitly historical candidate exploration. Its final section regenerates a development-only correlation heatmap and availability summary for the 11 final poster features, under figures/modeling. These are descriptive EDA, not fold-specific supervised selection. No test outcomes are plotted there.
+
+Do not infer the current training feature count from old figures. Current modeling data are under data/processed/modeling_preparation/final; protocol and results are under results/model_comparison.

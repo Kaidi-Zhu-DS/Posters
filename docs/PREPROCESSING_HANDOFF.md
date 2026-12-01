@@ -1,3 +1,5 @@
+> Current-model update: this document describes the historical upstream candidate handoff. For final training use [REVISED_TRAINING_WORKFLOW.md](REVISED_TRAINING_WORKFLOW.md), results/model_comparison/modeling_protocol.json and its versioned development data. The organizational designer-name indicator remains in candidate data but is excluded from current model X.
+
 # Preprocessing and training handoff
 
 This is a technical handoff, not submission/report prose. Start training from `data/processed/training_handoff/development.csv`. The task is count regression: poster X in year t predicts China's number of active parent militarized interstate disputes in year t+1.

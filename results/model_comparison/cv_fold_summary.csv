@@ -1,5 +1,0 @@
-fold,n_train,n_validation,train_start,train_end,validation_start,validation_end
-1,24,6,1951,1974,1976,1981
-2,30,6,1951,1980,1982,1987
-3,36,6,1951,1986,1988,1993
-4,42,6,1951,1992,1994,1999

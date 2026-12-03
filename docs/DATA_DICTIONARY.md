@@ -1,41 +1,29 @@
-# Final Model Feature Documentation — final
+# Model data dictionary
 
-All features are annual averages calculated from available poster-level observations.
+Annual poster features are means of available poster-level observations. Binary poster indicators become proportions among known records. Original measurement units are retained in the CSV; scaling happens inside training folds.
 
-| Category | Feature | Data Type / Unit | Description | Selection Rationale |
-|---|---|---|---|---|
-| Visual | red_ratio_mean | Continuous proportion, 0–1 | Mean proportion of red pixels | Captures red-color prevalence |
-| Visual | saturation_mean_mean | Continuous, 0–1 | Mean color saturation | Measures color vividness |
-| Visual | lightness_mean_mean | Continuous, CIELAB L* (0–100) | Mean image lightness | Represents overall brightness |
-| Visual | lightness_std_mean | Continuous, CIELAB L* units | Mean within-image lightness standard deviation | Captures brightness variation |
-| Visual | size_area_cm2_mean | Continuous, cm² | Mean printed area | Represents physical poster size |
-| Visual | size_aspect_ratio_mean | Continuous ratio, ≥1 | Mean ratio of the longer side to the shorter side | Captures poster shape |
-| Metadata | title_han_count_mean | Continuous mean count, Han characters | Mean Chinese character count in titles | Measures title length |
-| Metadata | designer_has_identified_mean | Continuous proportion, 0–1 | Proportion with identified designer entities | Captures designer attribution |
-| Metadata | publisher_military_name_marker_mean | Continuous proportion, 0–1 | Proportion with military publisher-name markers | Captures military-related wording |
-| Archive | archive_theme_military_mean | Continuous proportion, 0–1 | Proportion with military-theme labels | Captures military-themed content |
-| Archive | archive_tag_military_personnel_mean | Continuous proportion, 0–1 | Proportion with military-personnel tags | Captures military personnel references |
-
-Note: Proportions use nonmissing records as their denominator. Name markers indicate wording rather than verified affiliations. Archive labels are retrospective website annotations.
-
-## Model inputs and targets
-
-The table above has 11 poster features: nine contemporary features and two retrospective archive indicators. `full` uses all 11 plus the following two lags (13 X); `without_archive` excludes the archive pair (11 X). Archive indicators are not part of the primary historical forecasting experiment.
-
-| Column | Type / unit | Meaning |
+| Feature | Type / unit | Description |
 |---|---|---|
-| mid_lag1 | Discrete numerical count | Active China MID count in poster year t, available at the sequential forecast origin |
-| mid_lag2 | Discrete numerical count | Active China MID count in t-1 |
-| poster_year | Calendar year identifier | Poster feature year t; excluded from X |
-| target_year | Calendar year identifier | Outcome year t+1; excluded from X |
-| y_active_mid_count | Discrete numerical count, target | Distinct active parent disputes involving China in target year; excluded from X |
+| red_ratio_mean | Continuous proportion, 0–1 | Annual mean proportion of pixels meeting the red-pixel threshold |
+| saturation_mean_mean | Continuous, 0–1 | Annual mean of image-level mean HSV saturation |
+| lightness_mean_mean | Continuous, CIELAB L*, 0–100 | Annual mean of image-level mean lightness |
+| lightness_std_mean | Continuous, CIELAB L* units | Annual mean of within-image lightness standard deviation |
+| size_area_cm2_mean | Continuous, cm² | Annual mean physical printed area |
+| size_aspect_ratio_mean | Continuous ratio, at least 1 | Annual mean long-side/short-side ratio |
+| title_han_count_mean | Continuous mean count, Han characters | Annual mean Chinese-title Han-character count |
+| designer_has_identified_mean | Continuous proportion, 0–1 | Proportion of posters with an identified designer entity |
+| publisher_military_name_marker_mean | Continuous proportion, 0–1 | Annual mean name-wording indicator; not verified military affiliation |
+| mid_lag1 | Discrete numerical count | Active MID count in poster year t, observed before forecasting t+1 |
+| mid_lag2 | Discrete numerical count | Active MID count in year t-1 |
+| poster_year | Calendar-year identifier | Feature year t; not a predictor |
+| target_year | Calendar-year identifier | Outcome year t+1; not a predictor |
+| y_active_mid_count | Discrete nonnegative integer count; target | Distinct active parent disputes involving China in target_year |
 
-StandardScaler is fitted inside CV training folds for Ridge, Elastic Net, SVR and KNN. Trees are not scaled. This version uses no imputation. The saved compact development table has 49 rows and 16 columns; all features are measured before scaling.
+## Input groups
+- poster_only: the nine poster features above.
+- ar_only: the two MID lags.
+- poster_ar: all 11 predictors.
 
-## Extracted but excluded from the final model
+The modeling CSV has 49 rows (poster years 1951–1999) and 14 columns. Every input group uses the same years and CV folds. No dummy encoding is needed for these numeric predictors. Retrospective archive labels and the organizational designer-name marker remain in historical candidate preprocessing but are not current inputs.
 
-| Feature | Type / unit | Meaning / status |
-|---|---|---|
-| designer_org_name_marker_mean | Continuous proportion, 0–1 | Annual mean of automated organizational-name wording indicators among known records. Preserved in candidate preprocessing, excluded in final. |
-
-Exclusion was decided after seeing one missing test input (poster year 2005). This timing is disclosed; absence of matches is not equivalent to unknown metadata. No claim is made that missingness alone satisfies the course feature-deletion rule. Earlier selected-feature tables and EDA described a provisional 12-poster-feature set.
+The feature selection revision followed inspection of a missing test input; preserve this disclosure. The current models assume historical MID counts through year t are available at each sequential forecast origin. This is participation in active disputes, not conflict onset, initiation or severity.

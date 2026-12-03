@@ -1,0 +1,70 @@
+{
+  "model": "XGBoost",
+  "protocol_hash": "33aff6178cd26083c190b018e9cdee11735c294ff9d94acd7874907d4a01fa1a",
+  "modeling_data_sha256": "934d2bff665f8c5cf5657a730484cd6805eb0aa97e4969a0f493a26f09b09fb3",
+  "feature_sets": {
+    "poster_only": [
+      "red_ratio_mean",
+      "saturation_mean_mean",
+      "lightness_mean_mean",
+      "lightness_std_mean",
+      "size_area_cm2_mean",
+      "size_aspect_ratio_mean",
+      "title_han_count_mean",
+      "designer_has_identified_mean",
+      "publisher_military_name_marker_mean"
+    ],
+    "ar_only": [
+      "mid_lag1",
+      "mid_lag2"
+    ],
+    "poster_ar": [
+      "red_ratio_mean",
+      "saturation_mean_mean",
+      "lightness_mean_mean",
+      "lightness_std_mean",
+      "size_area_cm2_mean",
+      "size_aspect_ratio_mean",
+      "title_han_count_mean",
+      "designer_has_identified_mean",
+      "publisher_military_name_marker_mean",
+      "mid_lag1",
+      "mid_lag2"
+    ]
+  },
+  "random_states": [
+    0,
+    42,
+    123,
+    2026,
+    3407
+  ],
+  "cv": {
+    "strategy": "TimeSeriesSplit",
+    "n_splits": 4,
+    "test_size": 6,
+    "gap": 1
+  },
+  "parameter_grid": {
+    "max_depth": [
+      1,
+      2
+    ],
+    "learning_rate": [
+      0.03,
+      0.1
+    ],
+    "min_child_weight": [
+      1,
+      5
+    ],
+    "reg_lambda": [
+      1.0,
+      10.0,
+      100.0
+    ]
+  },
+  "selection_metric": "Mean fold RMSE",
+  "prediction_processing": "No clipping or rounding",
+  "test_used": false
+}

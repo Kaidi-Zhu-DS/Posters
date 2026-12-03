@@ -1,0 +1,2 @@
+model,feature_set,mean_cv_rmse,std_seed_rmse,mean_fold_sd_rmse,mean_cv_mae,mean_train_rmse,n_runs
+RidgeAR,ar_only,1.5308226253934771,0.0,0.3489167492315958,1.3145118035507455,1.86755487208853,5

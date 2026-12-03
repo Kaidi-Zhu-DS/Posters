@@ -1,0 +1,28 @@
+{
+  "model": "XGBoost",
+  "feature_set": "poster_ar",
+  "features_in_order": [
+    "red_ratio_mean",
+    "saturation_mean_mean",
+    "lightness_mean_mean",
+    "lightness_std_mean",
+    "size_area_cm2_mean",
+    "size_aspect_ratio_mean",
+    "title_han_count_mean",
+    "designer_has_identified_mean",
+    "publisher_military_name_marker_mean",
+    "mid_lag1",
+    "mid_lag2"
+  ],
+  "random_state": 2026,
+  "protocol_hash": "33aff6178cd26083c190b018e9cdee11735c294ff9d94acd7874907d4a01fa1a",
+  "modeling_data_sha256": "934d2bff665f8c5cf5657a730484cd6805eb0aa97e4969a0f493a26f09b09fb3",
+  "best_params": {
+    "learning_rate": 0.1,
+    "max_depth": 2,
+    "min_child_weight": 5,
+    "reg_lambda": 1.0
+  },
+  "fitted_on": "Complete development dataset",
+  "n_estimators": 4
+}

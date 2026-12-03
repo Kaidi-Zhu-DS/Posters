@@ -1,0 +1,22 @@
+Model,Candidate hyperparameters,Configurations
+Persistence,None; prediction = mid_lag1,1
+AR Ridge,"alpha: [0.001, 0.0031623, 0.01, 0.031623, 0.1, 0.31623, 1, 3.1623, 10, 31.623, 100,
+316.23, 1000]",13
+Elastic Net,"alpha: [0.001, 0.0031623, 0.01, 0.031623, 0.1, 0.31623, 1, 3.1623, 10, 31.623, 100]
+l1_ratio: [0.1, 0.3, 0.5, 0.7, 0.9, 1]",66
+SVR,"C: [0.1, 1, 10, 100]
+gamma: [scale, 0.001, 0.01, 0.1, 1]
+epsilon: [0.1, 0.5, 1]",60
+Decision Tree,"max_depth: [1, 2, 3]
+min_samples_leaf: [2, 4, 6]
+ccp_alpha: [0, 0.01, 0.1]",27
+Random Forest,"max_depth: [2, 4, None]
+min_samples_leaf: [2, 4, 6]
+max_features: [0.5, 1]",18
+XGBoost,"max_depth: [1, 2]
+learning_rate: [0.03, 0.1]
+min_child_weight: [1, 5]
+reg_lambda: [1, 10, 100]",24
+KNN,"n_neighbors: [3, 5, 7, 9, 11]
+weights: [uniform, distance]
+p: [1, 2]",20

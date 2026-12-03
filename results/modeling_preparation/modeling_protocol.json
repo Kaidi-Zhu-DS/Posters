@@ -1,10 +1,11 @@
 {
-  "version": "final",
-  "excluded_features": [
-    "designer_org_name_marker_mean"
-  ],
+  "task": "Sequential one-year-ahead active MID count regression",
+  "target": "y_active_mid_count",
+  "primary_metric": "RMSE",
+  "secondary_metric": "MAE",
+  "selection_scoring": "neg_root_mean_squared_error",
   "feature_sets": {
-    "full": [
+    "poster_only": [
       "red_ratio_mean",
       "saturation_mean_mean",
       "lightness_mean_mean",
@@ -13,13 +14,13 @@
       "size_aspect_ratio_mean",
       "title_han_count_mean",
       "designer_has_identified_mean",
-      "publisher_military_name_marker_mean",
-      "archive_theme_military_mean",
-      "archive_tag_military_personnel_mean",
+      "publisher_military_name_marker_mean"
+    ],
+    "ar_only": [
       "mid_lag1",
       "mid_lag2"
     ],
-    "without_archive": [
+    "poster_ar": [
       "red_ratio_mean",
       "saturation_mean_mean",
       "lightness_mean_mean",
@@ -33,7 +34,30 @@
       "mid_lag2"
     ]
   },
-  "target": "y_active_mid_count",
+  "poster_features": [
+    "red_ratio_mean",
+    "saturation_mean_mean",
+    "lightness_mean_mean",
+    "lightness_std_mean",
+    "size_area_cm2_mean",
+    "size_aspect_ratio_mean",
+    "title_han_count_mean",
+    "designer_has_identified_mean",
+    "publisher_military_name_marker_mean"
+  ],
+  "autoregressive_features": [
+    "mid_lag1",
+    "mid_lag2"
+  ],
+  "development_poster_years": [
+    1951,
+    1999
+  ],
+  "test_poster_years": [
+    2001,
+    2013
+  ],
+  "embargo_poster_year": 2000,
   "random_states": [
     0,
     42,
@@ -41,30 +65,27 @@
     2026,
     3407
   ],
-  "autoregressive_features": [
-    "mid_lag1",
-    "mid_lag2"
-  ],
   "cv": {
+    "strategy": "TimeSeriesSplit",
     "n_splits": 4,
     "test_size": 6,
     "gap": 1
   },
-  "primary_metric": "RMSE",
-  "primary_feature_set": "without_archive",
-  "test_poster_years": [
-    2001,
-    2013
-  ],
-  "development_poster_years": [
-    1951,
-    1999
-  ],
-  "revision_disclosure": "Feature exclusion decided after observing missingness in test inputs. Not a pristine untouched-test design. No automatic missing-column deletion.",
-  "preprocessing": "StandardScaler inside CV pipelines for Ridge, ElasticNet, SVR and KNN; no imputation.",
-  "prediction_protocol": "Fixed development-fitted models; sequential one-year-ahead forecasts with observed historical MID lags.",
-  "source_hashes": {
-    "development.csv": "3190b10f3e7375ce195ddef87caf7f6525af068f1b5909463124a7807bf61d5c",
-    "annual_model_table.csv": "8f04f8190e1ebb356dd084e3aee0e9b939fcdfd65d8ea4ef0e7f3db1893b66cc"
-  }
+  "comparison_design": {
+    "same_observations_across_feature_sets": true,
+    "same_folds_across_feature_sets": true,
+    "matched_algorithm_comparisons": true,
+    "selection_rule": "Use development CV to select models within each feature set. Do not use test scores for selection."
+  },
+  "preprocessing": {
+    "scaling": "StandardScaler fitted inside training folds for Ridge, ElasticNet, SVR and KNN",
+    "tree_scaling": false,
+    "imputation": null
+  },
+  "forecast_assumption": "MID counts through poster year t are observed when predicting target year t+1.",
+  "revision_disclosure": "Final feature selection was revised after test-input missingness had previously been inspected.",
+  "source_file": "data/processed/training_handoff/development.csv",
+  "source_sha256": "3190b10f3e7375ce195ddef87caf7f6525af068f1b5909463124a7807bf61d5c",
+  "modeling_data_file": "data/processed/modeling_preparation/development_modeling.csv",
+  "modeling_data_sha256": "934d2bff665f8c5cf5657a730484cd6805eb0aa97e4969a0f493a26f09b09fb3"
 }

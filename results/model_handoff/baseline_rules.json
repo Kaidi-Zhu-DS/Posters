@@ -1,0 +1,10 @@
+{
+  "Persistence": {
+    "type": "column",
+    "column": "mid_lag1"
+  },
+  "Historical Mean": {
+    "type": "constant",
+    "value": 3.306122448979592
+  }
+}

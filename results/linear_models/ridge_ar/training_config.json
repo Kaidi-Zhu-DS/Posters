@@ -1,0 +1,44 @@
+{
+  "model": "RidgeAR",
+  "protocol_hash": "33aff6178cd26083c190b018e9cdee11735c294ff9d94acd7874907d4a01fa1a",
+  "modeling_data_sha256": "934d2bff665f8c5cf5657a730484cd6805eb0aa97e4969a0f493a26f09b09fb3",
+  "feature_sets": {
+    "ar_only": [
+      "mid_lag1",
+      "mid_lag2"
+    ]
+  },
+  "random_states": [
+    0,
+    42,
+    123,
+    2026,
+    3407
+  ],
+  "cv": {
+    "strategy": "TimeSeriesSplit",
+    "n_splits": 4,
+    "test_size": 6,
+    "gap": 1
+  },
+  "parameter_grid": {
+    "model__alpha": [
+      0.001,
+      0.0031622776601683794,
+      0.01,
+      0.03162277660168379,
+      0.1,
+      0.31622776601683794,
+      1.0,
+      3.1622776601683795,
+      10.0,
+      31.622776601683793,
+      100.0,
+      316.22776601683796,
+      1000.0
+    ]
+  },
+  "selection_metric": "Mean fold RMSE",
+  "prediction_processing": "No clipping or rounding",
+  "test_used": false
+}

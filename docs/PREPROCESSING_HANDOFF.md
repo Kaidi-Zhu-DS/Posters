@@ -1,4 +1,4 @@
-> Current-model update: this document describes the historical upstream candidate handoff. For final training use [REVISED_TRAINING_WORKFLOW.md](REVISED_TRAINING_WORKFLOW.md), results/model_comparison/modeling_protocol.json and its versioned development data. The organizational designer-name indicator remains in candidate data but is excluded from current model X.
+> Upstream candidate-data reference: this document describes original collection/annual aggregation and the 51/1/13 chronological split. For current final-model inputs use [TRAINING_WORKFLOW.md](TRAINING_WORKFLOW.md) and results/modeling_preparation/modeling_protocol.json: poster_only=9, ar_only=2, poster_ar=11, common development=49 rows. Current training is in the self-contained notebooks; all-model handoff is results/model_handoff/. Historical candidate feature groups below are not final model inputs.
 
 # Preprocessing and training handoff
 

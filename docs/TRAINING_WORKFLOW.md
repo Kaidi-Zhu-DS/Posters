@@ -30,3 +30,7 @@ Construct MID lags from a continuous calendar-year history, including the embarg
 Report test RMSE/MAE per model/input/seed and mean/SD across the five seeds for each model/input combination. Do not average all 95 scores together, select the best seed on test, or introduce prediction averaging/rounding/clipping without a development-validated protocol. Evaluating all methods is a predeclared benchmark comparison, not permission to repeatedly tune against test outcomes.
 
 The input-feature revision followed inspection of test-input missingness; disclose this. The final export is marked test_evaluated=False. Deterministic seed repeats may coincide; fold SD is descriptive variation across periods, not a confidence interval.
+
+
+## Portable text hashes
+Preparation and training normalize text line endings to CRLF before hashing. This preserves existing Windows-generated protocol/data identifiers across Windows, Linux and macOS. It does not alter predictor values, fitted models or scores.

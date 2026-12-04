@@ -1,0 +1,3 @@
+model_id,model,feature_set,random_state,n_test,test_rmse,test_mae
+persistence,Persistence,benchmark,,13,1.9215378456610457,1.6923076923076923
+historical_mean,Historical Mean,benchmark,,13,1.991226390776941,1.5620094191522762

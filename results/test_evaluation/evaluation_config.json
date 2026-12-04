@@ -1,0 +1,113 @@
+{
+  "task": "Sequential one-year-ahead active MID count regression",
+  "target": "y_active_mid_count",
+  "protocol_hash": "33aff6178cd26083c190b018e9cdee11735c294ff9d94acd7874907d4a01fa1a",
+  "development_data_sha256": "934d2bff665f8c5cf5657a730484cd6805eb0aa97e4969a0f493a26f09b09fb3",
+  "test_data_sha256": "fd57340603b4df6d97b66ece111d9d63a4ecf75e2ae43a059412654ea45bcb3d",
+  "development_data_file": "data/processed/modeling_preparation/development_modeling.csv",
+  "test_data_file": "data/processed/modeling_preparation/test_modeling.csv",
+  "development_shape": [
+    49,
+    14
+  ],
+  "test_shape": [
+    13,
+    14
+  ],
+  "test_poster_years": [
+    2001,
+    2013
+  ],
+  "test_target_years": [
+    2002,
+    2014
+  ],
+  "feature_sets": {
+    "poster_only": [
+      "red_ratio_mean",
+      "saturation_mean_mean",
+      "lightness_mean_mean",
+      "lightness_std_mean",
+      "size_area_cm2_mean",
+      "size_aspect_ratio_mean",
+      "title_han_count_mean",
+      "designer_has_identified_mean",
+      "publisher_military_name_marker_mean"
+    ],
+    "ar_only": [
+      "mid_lag1",
+      "mid_lag2"
+    ],
+    "poster_ar": [
+      "red_ratio_mean",
+      "saturation_mean_mean",
+      "lightness_mean_mean",
+      "lightness_std_mean",
+      "size_area_cm2_mean",
+      "size_aspect_ratio_mean",
+      "title_han_count_mean",
+      "designer_has_identified_mean",
+      "publisher_military_name_marker_mean",
+      "mid_lag1",
+      "mid_lag2"
+    ]
+  },
+  "random_states": [
+    0,
+    42,
+    123,
+    2026,
+    3407
+  ],
+  "primary_metric": "RMSE",
+  "secondary_metric": "MAE",
+  "n_fitted_models": 95,
+  "n_baselines": 2,
+  "n_model_configurations": 19,
+  "forecast_assumption": "MID counts through poster year t are observed when predicting target year t+1.",
+  "selection_rule": "Model selection based exclusively on development cross-validation RMSE.",
+  "aggregation_rule": "Calculate RMSE and MAE separately for each seed, then calculate mean and sample standard deviation across seeds within each model and feature set.",
+  "standard_deviation_ddof": 1,
+  "prediction_processing": "No clipping, rounding or seed averaging",
+  "diagnostic_seed": 42,
+  "selected_model_ids": [
+    "RidgeAR__ar_only__seed_0",
+    "RidgeAR__ar_only__seed_42",
+    "RidgeAR__ar_only__seed_123",
+    "RidgeAR__ar_only__seed_2026",
+    "RidgeAR__ar_only__seed_3407",
+    "ElasticNet__poster_ar__seed_0",
+    "ElasticNet__poster_ar__seed_42",
+    "ElasticNet__poster_ar__seed_123",
+    "ElasticNet__poster_ar__seed_2026",
+    "ElasticNet__poster_ar__seed_3407",
+    "DecisionTree__poster_only__seed_0",
+    "DecisionTree__poster_only__seed_42",
+    "DecisionTree__poster_only__seed_123",
+    "DecisionTree__poster_only__seed_2026",
+    "DecisionTree__poster_only__seed_3407"
+  ],
+  "training_environment": {
+    "python": "3.13.15",
+    "packages": {
+      "numpy": "2.5.3",
+      "pandas": "3.0.5",
+      "scikit-learn": "1.9.1",
+      "xgboost": "3.4.1",
+      "joblib": "1.6.0"
+    }
+  },
+  "evaluation_environment": {
+    "python": "3.13.18",
+    "packages": {
+      "numpy": "2.5.3",
+      "pandas": "3.0.5",
+      "scikit-learn": "1.9.1",
+      "xgboost": "3.4.1",
+      "joblib": "1.6.0"
+    }
+  },
+  "models_refitted": false,
+  "test_based_selection": false,
+  "test_evaluated": true
+}

@@ -1,0 +1,7 @@
+model,n_seeds,cv_improved_seeds,test_improved_seeds,test_tied_seeds
+DecisionTree,5,0,4,0
+ElasticNet,5,0,0,0
+KNN,5,0,0,0
+RandomForest,5,0,3,0
+SVR,5,0,0,0
+XGBoost,5,0,4,0

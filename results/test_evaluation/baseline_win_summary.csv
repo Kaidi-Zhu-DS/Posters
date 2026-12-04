@@ -1,0 +1,4 @@
+feature_set,n_models,beats_persistence,beats_historical_mean
+ar_only,7,5,6
+poster_only,6,2,2
+poster_ar,6,3,3

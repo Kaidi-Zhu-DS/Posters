@@ -1,0 +1,3 @@
+model,feature_set,mean_test_rmse,mean_test_mae,std_test_rmse,std_test_mae,n_runs,n_seeds
+Persistence,benchmark,1.9215378456610457,1.6923076923076923,,,1,0
+Historical Mean,benchmark,1.991226390776941,1.5620094191522762,,,1,0

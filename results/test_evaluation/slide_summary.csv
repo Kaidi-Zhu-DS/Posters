@@ -1,0 +1,6 @@
+Model,Features,CV RMSE,Test RMSE,Test MAE
+Ridge,AR only,1.531 ± 0.000,1.732 ± 0.000,1.377 ± 0.000
+Persistence,Baseline,1.580,1.922,1.692
+ElasticNet,Poster + AR,1.690 ± 0.000,1.842 ± 0.000,1.498 ± 0.000
+Decision Tree,Poster only,1.852 ± 0.085,1.998 ± 0.158,1.565 ± 0.028
+Historical Mean,Baseline,2.097,1.991,1.562

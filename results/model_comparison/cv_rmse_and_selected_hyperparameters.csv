@@ -1,0 +1,47 @@
+﻿model,feature_set,mean_cv_rmse,std_seed_rmse,n_seeds,selected_hyperparameters
+DecisionTree,ar_only,1.587811198421376,0.0,5,"All 5 seeds: ccp_alpha=0.1, max_depth=3, min_samples_leaf=2"
+DecisionTree,poster_ar,1.743780187132678,0.0,5,"All 5 seeds: ccp_alpha=0, max_depth=3, min_samples_leaf=4"
+DecisionTree,poster_only,1.8516383535647947,0.0854272846502162,5,"Seeds 0, 42, 3407: ccp_alpha=0, max_depth=3, min_samples_leaf=4
+Seeds 123, 2026: ccp_alpha=0, max_depth=2, min_samples_leaf=4"
+ElasticNet,ar_only,1.5310292959985987,0.0,5,"All 5 seeds: alpha=0.001, l1_ratio=1"
+ElasticNet,poster_ar,1.6904236671181851,0.0,5,"All 5 seeds: alpha=0.316228, l1_ratio=0.9"
+ElasticNet,poster_only,2.096790155579756,0.0,5,"All 5 seeds: alpha=1, l1_ratio=0.9"
+KNN,ar_only,1.559636584909559,0.0,5,"All 5 seeds: n_neighbors=5, p=2, weights=uniform"
+KNN,poster_ar,2.026108621481706,0.0,5,"All 5 seeds: n_neighbors=7, p=2, weights=distance"
+KNN,poster_only,2.218376197174328,0.0,5,"All 5 seeds: n_neighbors=11, p=1, weights=distance"
+RandomForest,ar_only,1.620589173114992,0.016942561945014072,5,"All 5 seeds: max_depth=4, min_samples_leaf=2, max_features=1"
+RandomForest,poster_ar,1.8432033290578076,0.022101912583140013,5,"Seeds 0: max_depth=4, min_samples_leaf=2, max_features=1
+Seeds 42, 123, 2026, 3407: min_samples_leaf=2, max_features=1"
+RandomForest,poster_only,1.988339527228375,0.0322435188792443,5,"Seeds 0, 42: min_samples_leaf=2, max_features=1
+Seeds 123: max_depth=4, min_samples_leaf=2, max_features=0.5
+Seeds 2026, 3407: max_depth=4, min_samples_leaf=2, max_features=1"
+RidgeAR,ar_only,1.5308226253934771,0.0,5,All 5 seeds: alpha=0.001
+SVR,ar_only,1.577023685290038,0.0,5,"All 5 seeds: C=100, epsilon=1, gamma=0.01"
+SVR,poster_ar,1.8060734636380151,0.0,5,"All 5 seeds: C=10, epsilon=1, gamma=0.1"
+SVR,poster_only,1.9624633651233083,0.0,5,"All 5 seeds: C=1, epsilon=1, gamma=0.1"
+XGBoost,ar_only,1.7685959524453843,0.026968855589751074,5,"Seeds 0: max_depth=1, learning_rate=0.1, min_child_weight=1, reg_lambda=10, n_estimators=3
+Seeds 42: max_depth=1, learning_rate=0.1, min_child_weight=5, reg_lambda=10, n_estimators=2
+Seeds 123: max_depth=1, learning_rate=0.1, min_child_weight=5, reg_lambda=1,
+    n_estimators=26
+Seeds 2026: max_depth=1, learning_rate=0.03, min_child_weight=5, reg_lambda=10,
+    n_estimators=4
+Seeds 3407: max_depth=1, learning_rate=0.03, min_child_weight=5, reg_lambda=1,
+    n_estimators=7"
+XGBoost,poster_ar,2.0028674628645895,0.057268583365928744,5,"Seeds 0: max_depth=1, learning_rate=0.1, min_child_weight=5, reg_lambda=1, n_estimators=38
+Seeds 42: max_depth=2, learning_rate=0.03, min_child_weight=5, reg_lambda=1,
+    n_estimators=85
+Seeds 123: max_depth=2, learning_rate=0.1, min_child_weight=5, reg_lambda=1,
+    n_estimators=174
+Seeds 2026: max_depth=2, learning_rate=0.1, min_child_weight=5, reg_lambda=1,
+    n_estimators=4
+Seeds 3407: max_depth=1, learning_rate=0.1, min_child_weight=1, reg_lambda=100,
+    n_estimators=42"
+XGBoost,poster_only,2.0663177658553904,0.02616465866602924,5,"Seeds 0: max_depth=2, learning_rate=0.03, min_child_weight=5, reg_lambda=10,
+    n_estimators=39
+Seeds 42: max_depth=1, learning_rate=0.1, min_child_weight=5, reg_lambda=1, n_estimators=81
+Seeds 123: max_depth=1, learning_rate=0.1, min_child_weight=5, reg_lambda=10,
+    n_estimators=5
+Seeds 2026: max_depth=1, learning_rate=0.1, min_child_weight=1, reg_lambda=1,
+    n_estimators=4
+Seeds 3407: max_depth=1, learning_rate=0.03, min_child_weight=5, reg_lambda=1,
+    n_estimators=70"

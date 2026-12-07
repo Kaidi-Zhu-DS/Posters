@@ -1,0 +1,5 @@
+﻿feature_set,model,mean_cv_rmse,std_seed_rmse,n_seeds,selected_hyperparameters
+poster_only,DecisionTree,1.8516383535647947,0.0854272846502162,5,"Seeds 0, 42, 3407: ccp_alpha=0, max_depth=3, min_samples_leaf=4
+Seeds 123, 2026: ccp_alpha=0, max_depth=2, min_samples_leaf=4"
+ar_only,RidgeAR,1.5308226253934771,0.0,5,All 5 seeds: alpha=0.001
+poster_ar,ElasticNet,1.6904236671181851,0.0,5,"All 5 seeds: alpha=0.316228, l1_ratio=0.9"

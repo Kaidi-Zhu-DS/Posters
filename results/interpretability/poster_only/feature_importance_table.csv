@@ -1,0 +1,10 @@
+Category,Feature,Description,Impurity Importance,raw_feature
+Visual,Red Pixel Share,Mean proportion of red pixels,0.0,red_ratio_mean
+Visual,Color Saturation,Mean color saturation,0.0,saturation_mean_mean
+Visual,Mean Brightness,Mean image lightness,0.08743662765737818,lightness_mean_mean
+Visual,Brightness Variation,Mean within-image lightness standard deviation,0.0,lightness_std_mean
+Visual,Printed Poster Area,Mean printed area (cm²),0.05061328205649195,size_area_cm2_mean
+Visual,Poster Aspect Ratio,Mean poster aspect ratio,0.16406605550199913,size_aspect_ratio_mean
+Metadata,Title Length (Chinese Characters),Mean Chinese character count in titles,0.0,title_han_count_mean
+Metadata,Identified Designer Share,Proportion with identified designers,0.15030428555979,designer_has_identified_mean
+Metadata,Military Publisher Share,Proportion with military publisher-name markers,0.5475797492243407,publisher_military_name_marker_mean

@@ -1,0 +1,18 @@
+Model Specification,Value
+Model,Decision Tree Regressor
+Feature Set,Poster Only
+Number of Features,9
+Split Criterion,squared_error
+Max Depth (configured),3
+Actual Tree Depth,3
+Minimum Samples per Leaf,4
+Cost-complexity Pruning (ccp_alpha),0.0
+Number of Leaves,7
+Preprocessing,No scaling
+Development Period,1952–2000
+Embargo,1 year
+Test Period,2002–2014
+Development Observations,49
+Test Observations,13
+CV RMSE,1.7893
+Test RMSE,2.1141

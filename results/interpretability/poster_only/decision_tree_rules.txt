@@ -1,0 +1,19 @@
+|--- Military Publisher Share <= 0.00397
+|   |--- Poster Aspect Ratio <= 1.48142
+|   |   |--- Printed Poster Area <= 4160.00684
+|   |   |   |--- value: [0.83333]
+|   |   |--- Printed Poster Area >  4160.00684
+|   |   |   |--- value: [2.20000]
+|   |--- Poster Aspect Ratio >  1.48142
+|   |   |--- Mean Brightness <= 62.63538
+|   |   |   |--- value: [4.50000]
+|   |   |--- Mean Brightness >  62.63538
+|   |   |   |--- value: [2.66667]
+|--- Military Publisher Share >  0.00397
+|   |--- Identified Designer Share <= 0.94052
+|   |   |--- Military Publisher Share <= 0.01641
+|   |   |   |--- value: [6.00000]
+|   |   |--- Military Publisher Share >  0.01641
+|   |   |   |--- value: [3.11111]
+|   |--- Identified Designer Share >  0.94052
+|   |   |--- value: [6.40000]

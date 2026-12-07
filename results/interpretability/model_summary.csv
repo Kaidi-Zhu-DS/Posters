@@ -1,0 +1,14 @@
+Model Specification,Value
+Model,Elastic Net
+Feature Set,Poster + AR
+Number of Features,11
+Alpha,0.3162
+L1 Ratio,0.9
+Preprocessing,StandardScaler
+Development Period,1952–2000
+Embargo,1 year
+Test Period,2002–2014
+Development Observations,49
+Test Observations,13
+CV RMSE,1.6904
+Test RMSE,1.8423

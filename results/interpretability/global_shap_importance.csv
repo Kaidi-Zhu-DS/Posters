@@ -1,0 +1,12 @@
+feature,mean_abs_shap,mean_signed_shap
+mid_lag1,0.6216154520835981,-0.008306665283967913
+red_ratio_mean,0.16663813230118735,-0.11799452254523797
+size_area_cm2_mean,0.0789866034540787,-0.03921256635610061
+lightness_mean_mean,0.028987728065471372,0.006008843520077773
+saturation_mean_mean,0.0,0.0
+lightness_std_mean,0.0,0.0
+size_aspect_ratio_mean,0.0,0.0
+title_han_count_mean,0.0,0.0
+designer_has_identified_mean,0.0,0.0
+publisher_military_name_marker_mean,0.0,0.0
+mid_lag2,0.0,0.0

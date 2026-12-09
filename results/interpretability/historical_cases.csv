@@ -1,6 +1,11 @@
 target_year,event,sample,poster_year,actual,prediction
+1954,First Taiwan Strait Crisis,development,1953,6.0,4.2996042184981125
+1958,Second Taiwan Strait Crisis,development,1957,4.0,2.438058102952859
 1962,Sino-Indian War,development,1961,5.0,3.678429715100873
 1965,Chinese support for North Vietnam,development,1964,7.0,4.103559152070908
-1969,Sino-Soviet border conflict,development,1968,5.0,3.697657805147161
+1969,Sino-Soviet Border Conflict,development,1968,5.0,3.697657805147161
 1979,Sino-Vietnamese War,development,1978,4.0,2.7379883146085042
-2016,South China Sea standoff,unavailable,2015,,
+1988,Johnson South Reef Skirmish,development,1987,2.0,4.469339742388785
+2010,Senkaku/Diaoyu Islands Dispute,test,2009,5.0,2.947612847626574
+2012,Scarborough Shoal Standoff,test,2011,3.0,2.9144585716727773
+2016,Sino-US South China Sea Standoff,unavailable,2015,,
